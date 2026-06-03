@@ -1,0 +1,352 @@
+/* 
+  Standard Professional Styles for Akshay Enterprises
+  Clean, corporate, and reliable.
+*/
+
+
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+}
+
+:root {
+    --brand-primary: #0A192F;      /* Deep Charcoal Navy */
+    --brand-secondary: #112B4F;    /* Slightly lighter Navy */
+    --brand-accent: #F37021;       /* Vibrant Logo Orange */
+    --brand-accent-light: #FF8A45; /* Lighter Orange */
+    --brand-light: #F8FAFC;        /* Cool Slate Off-white */
+    --brand-dark: #07101F;         /* Deepest Navy for footer */
+    
+    /* Override Bootstrap Defaults */
+    --bs-primary: var(--brand-primary);
+    --bs-primary-rgb: 10, 25, 47;
+    --bs-warning: var(--brand-accent);
+    --bs-warning-rgb: 243, 112, 33;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--brand-light);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--brand-primary);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--brand-secondary);
+}
+
+/* Force Bootstrap primary classes to use custom color */
+.text-primary { color: var(--brand-primary) !important; }
+.bg-primary { background-color: var(--brand-primary) !important; }
+.text-warning { color: var(--brand-accent) !important; }
+.bg-warning { background-color: var(--brand-accent) !important; }
+.bg-brand-light { background-color: var(--brand-light) !important; }
+
+/* Custom Buttons */
+.btn-primary, .btn-accent { 
+    background-color: var(--brand-accent) !important; 
+    border-color: var(--brand-accent) !important; 
+    color: #ffffff !important; /* White text for contrast on orange */
+    border-radius: 4px !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+.btn-primary:hover, .btn-accent:hover {
+    background-color: var(--brand-accent-light) !important;
+    border-color: var(--brand-accent-light) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    color: #ffffff !important;
+}
+
+.btn-navy {
+    background-color: var(--brand-primary) !important;
+    border-color: var(--brand-primary) !important;
+    color: #ffffff !important;
+    border-radius: 4px !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+.btn-navy:hover {
+    background-color: var(--brand-secondary) !important;
+    border-color: var(--brand-secondary) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    color: #ffffff !important;
+}
+
+.btn-outline-primary, .btn-outline-accent {
+    background-color: transparent !important;
+    border-color: var(--brand-accent) !important;
+    color: var(--brand-accent) !important;
+    border-radius: 4px !important;
+    transition: all 0.3s ease;
+}
+.btn-outline-primary:hover, .btn-outline-accent:hover {
+    background-color: var(--brand-accent) !important;
+    border-color: var(--brand-accent) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+
+body { 
+    font-family: 'Public Sans', system-ui, -apple-system, sans-serif;
+    background-color: #ffffff;
+    overflow-x: hidden;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6, .display-3, .display-4, .display-5 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Custom Section Padding */
+.section-padding {
+    padding: 100px 0;
+}
+
+/* Core Brand Colors */
+.text-primary { color: var(--brand-primary) !important; }
+.bg-primary { background-color: var(--brand-primary) !important; }
+.text-dark { color: var(--brand-dark) !important; }
+.bg-dark { background-color: var(--brand-dark) !important; }
+
+/* Subtle Hover Effects for Interactivity */
+.hover-lift { 
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hover-lift:hover { 
+    transform: translateY(-3px); 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1) !important; 
+}
+
+/* Custom Cards */
+.custom-card {
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    overflow: hidden;
+    height: 100%;
+}
+
+.custom-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.hero-bg { 
+    position: relative;
+    background: url('images/hero.webp') center center / cover no-repeat;
+    padding: 60px 0; /* Reduced padding for proper height */
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(135deg, rgba(10, 25, 47, 0.95) 0%, rgba(10, 25, 47, 0.6) 100%); /* Updated to Deep Navy */
+    z-index: 1;
+}
+
+/* Glassmorphism Panel */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.letter-spacing-1 {
+    letter-spacing: 0.05em;
+}
+
+.text-uppercase {
+    letter-spacing: 0.05em;
+}
+
+/* Form Focus Glow */
+.form-control:focus {
+    border-color: var(--brand-accent);
+    box-shadow: 0 0 0 0.25rem rgba(243, 112, 33, 0.25);
+}
+
+/* Map Styling */
+.map-container iframe {
+    width: 100%;
+}
+
+/* Image Zoom */
+.img-hover-container {
+    overflow: hidden;
+}
+.img-hover-zoom {
+    transition: transform 0.5s ease;
+}
+.custom-card:hover .img-hover-zoom {
+    transform: scale(1.05);
+}
+
+.hero-bg > .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* UI Elements */
+.section-divider { 
+    width: 60px; 
+    height: 4px; 
+    background-color: var(--brand-accent); 
+    border-radius: 2px; 
+}
+
+/* Floating WA */
+.wa-float { 
+    position: fixed; 
+    bottom: 20px; 
+    right: 20px; 
+    z-index: 1050; 
+}
+
+.wa-float-btn { 
+    width: 60px; 
+    height: 60px; 
+    border-radius: 50%; 
+    background-color: #25D366; 
+    color: white; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 30px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+    transition: background-color 0.2s; 
+}
+
+.wa-float-btn:hover { 
+    background-color: #1ebc5a; 
+    color: white; 
+}
+
+/* Animations */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease;
+}
+
+.reveal-on-scroll.is-revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Contact Info Card */
+.bg-primary-gradient {
+    background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-secondary) 100%);
+}
+
+/* Footer Styling */
+.footer-modern {
+    background-color: var(--brand-primary);
+    color: #ffffff;
+    border-top: 2px solid var(--brand-accent);
+}
+
+.footer-modern h5 {
+    color: var(--brand-accent) !important;
+    font-weight: 700;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 1.25rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+}
+
+.footer-modern a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-modern a:hover {
+    color: var(--brand-accent);
+}
+
+.footer-modern .social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-modern .social-icon:hover {
+    background-color: var(--brand-accent);
+    color: var(--brand-primary);
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 20px 0;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Logo Scrolling Marquee */
+.logo-slider {
+    overflow: hidden;
+    padding: 30px 0;
+    white-space: nowrap;
+    position: relative;
+}
+
+.logo-slider:hover .logo-slide-track {
+    animation-play-state: paused;
+}
+
+.logo-slide-track {
+    display: inline-block;
+    animation: scroll-left 30s linear infinite;
+}
+
+.logo-slide-track img {
+    height: 65px; /* Increased height to make them a little bigger */
+    margin: 0 40px;
+    display: inline-block;
+    vertical-align: middle;
+    mix-blend-mode: multiply; /* Removes the white background of the logos */
+    transition: all 0.3s ease;
+}
+
+.logo-slide-track img:hover {
+    transform: scale(1.1); /* Subtle zoom on hover */
+}
+
+.logo-slide-track .text-logo {
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 22px;
+    font-weight: bold;
+    color: #6c757d;
+    margin: 0 40px;
+    transition: all 0.3s ease;
+}
+
+.logo-slide-track .text-logo:hover {
+    color: #212529;
+}
+
+@keyframes scroll-left {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
